@@ -1,0 +1,5 @@
+sherpa-onnx
+sounddevice
+python-xlib
+opencc-python-reimplemented
+numpy

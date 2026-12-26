@@ -1,0 +1,24 @@
+# pip --target install directory (users run pip install themselves)
+site/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Runtime artifacts
+dictate.state
+*.log
+
+# Downloaded models (users obtain these themselves)
+models/ggml-*.bin
+models/sensevoice/model.int8.onnx
+models/sensevoice/tokens.txt
+
+# Build tools / unrelated projects
+whisper.cpp/
+cmake-*/
+build/

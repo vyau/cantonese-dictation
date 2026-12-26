@@ -1,0 +1,6 @@
+faster-whisper
+sounddevice
+python-xlib
+opencc-python-reimplemented
+numpy
+huggingface-hub
